@@ -1,1 +1,4 @@
 - &nbsp; in html/templates
+- jshint
+- hipchat
+- style
