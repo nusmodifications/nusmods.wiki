@@ -2,3 +2,4 @@
 - jshint
 - hipchat
 - style
+- newline at end of file
