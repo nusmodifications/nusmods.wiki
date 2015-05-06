@@ -1,9 +1,9 @@
 ![NUSModulation Icon](http://i.imgur.com/4cxTTzM.png)
 
-NUSModulation - NUSMods Summer Program
+NUSModulation Summer Program
 ==
 
-Summer is finally here! Are you looking for a meaningful way to spend your summer? Look no further! Be part of NUSModulation, a summer program for budding student developers to contribute to NUSMods by working on exciting NUSMods-related projects which are part of future iterations of NUSMods.
+Summer is finally here! Are you looking for a meaningful way to spend your summer? Look no further! Be part of NUSModulation, a summer program where budding student developers can contribute to NUSMods by working on exciting NUSMods-related projects which are part of future iterations of NUSMods.
 
 ### How NUSModulation Works
 1. Select a project from the suggested list of projects (or propose your own).
