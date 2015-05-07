@@ -106,4 +106,6 @@ After every semester, student are encouraged to add reviews for the modules they
 **Difficulty:**
 Medium
 
-We look forward to your active participation!
+***
+
+Questions regarding NUSModulation can be directed to Yang Shun at [tay.yang.shun@gmail.com](tay.yang.shun@gmail.com). We look forward to your active participation!
