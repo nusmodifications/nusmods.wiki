@@ -21,6 +21,8 @@ Summer is finally here! Are you looking for a meaningful way to spend your summe
 
 Please email your resume/CV and preferences to NUSMods Team (nusmods@googlegroups.com), and introduce yourself, tell us why you are a good fit to work on your preferred projects, and a brief execution plan of the project. Shortlisted candidates will be contacted for an interview.
 
+**Application Deadline: 18th May 2015 2359 hours.**
+
 ***
 
 ### List of Summer Projects
