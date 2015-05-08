@@ -15,7 +15,9 @@ Summer is finally here! Are you looking for a meaningful way to spend your summe
 - Opportunity to learn cutting edge web development technology under the guidance of the founding developers of NUSMods.
 - Interaction with the NUSMods core team in the form of progress and code reviews
 - Earn modular credits under CP3108 Independent Work (The NUSModulation project can be your Orbital project if you are part of Orbital programme).
-- Earn modular credits, street credibility, and an impressive boost to your portfolio! We regret to inform you that there's no stipend involved, but the opportunity to contribute to your school and leave your mark in NUSMods history far surpasses monetary benefits.
+- Increased street credibility, and an impressive boost to your portfolio! We regret to inform you that there's no stipend involved, but the opportunity to contribute to your school and leave your mark in NUSMods history far surpasses monetary benefits.
+- NUSMods Swag.
+- Certificate of completion.
 
 ### Cool! How do I apply?
 
