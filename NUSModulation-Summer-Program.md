@@ -5,6 +5,8 @@ NUSModulation Summer Program
 
 Summer is finally here! Are you looking for a meaningful way to spend your summer? Look no further! Be part of NUSModulation, a summer program where budding student developers can contribute to NUSMods by working on exciting NUSMods-related projects which are part of future iterations of NUSMods.
 
+This page will be updated from time to time. Please check back often!
+
 ### How NUSModulation Works
 1. Select a project from the suggested list of projects (or propose your own).
 2. Complete the project over the summer.
@@ -97,6 +99,20 @@ Hard
 
 ***
 
+#### Better Search
+
+The current search bar implementation only shows a list of modules retrieved from NUSMods API. With the addition of more information into NUSMods, such as module data, venues, apps, projects, these information should also be accessible to the user via the search bar.
+
+Front end search is possible but limited as the front end does not cache much of the data in memory. Therefore, a back end search is preferred. A search results page will have to be built, that renders search results obtained from the back end. The back end will consist of a database and can do a daily sync of data from the various API sources.
+
+**Skills Required:**
+- Basic knowledge about information retrieval: indexing, stemming, etc.
+- Full-stack web development experience.
+
+**Difficulty:**
+Hard
+
+***
 #### Module Reviews Leaderboard
 
 After every semester, student are encouraged to add reviews for the modules they have taken on NUSMods, for the benefit of future generations. Currently, the Disqus plugin is being used for the reviews section for each module. As part of incentivising people to contribute their reviews, a reviews leaderboard can be created to showcase the top reviewers and reviews. The Disqus API can be used to fetch information about the state of the reviews submitted on NUSMods, and processing can be done from there.
