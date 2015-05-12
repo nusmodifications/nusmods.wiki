@@ -49,7 +49,7 @@ Medium
 
 The current version of NUSMods timetable is built using tables. The downside of using tables is that they are not responsive and not viewable on devices of narrow screen width, such as mobile devices. The team has experimented with approaches such as the new CSS flexbox, and a responsive version of a timetable has been created. In this new version, the timetable layout changes to a vertical one beyond a certain screen width (view example [here](http://nusmods.com/venues/COM1-0113)). However, the downside of the current approach that uses CSS flexbox is that it does not allow modifying of the timetable cells. It should be possible to merge both approaches and create a timetable interface that is both responsive and modifiable.
 
-This project entails a rewriting of the core timetable interface using CSS flexbox that is both responsive and modifiable.
+This project entails a rewriting of the core timetable interface using CSS flexbox that is both responsive and adding/removing of timetable modules.
 
 **Skills Required:**
 - Good grasp of HTML/CSS and JavaScript.
