@@ -1,4 +1,4 @@
-Airbnb has written a really nice style guide for ES6 here. We follow Airbnb's JavaScript style guide, with some special additional conventions for our React code.
+Airbnb has written a really nice style guide for ES6 here. We follow Airbnb's JavaScript style guide, with some special additional conventions for React code in future.
 
 #### Importing
 
