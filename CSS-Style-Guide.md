@@ -96,7 +96,11 @@ body {
 For properties with multiple values, separate each value with a single space following the comma(s).
 
 ```
-  font-family: Helvetica, sans-serif;
+/* Bad */
+font-family: Helvetica,Arial,sans-serif;
+
+/* Good */
+font-family: Helvetica, Arial, sans-serif;
 ```
 
 
