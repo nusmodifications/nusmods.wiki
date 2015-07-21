@@ -51,7 +51,8 @@ Property-value pairs should be listed starting on the line after the opening cur
 - Comma-separated property values should include a space after each comma (e.g., box-shadow).
 - Don't include spaces after commas within `rgb()`, `rgba()`, `hsl()`, `hsla()`, or `rect()` values. This helps differentiate multiple color values (comma, no space) from multiple property values (comma with space).
 - Don't prefix property values or color parameters with a leading zero (e.g., `.5` instead of `0.5` and `-.5px` instead of `-0.5px`).
-- Quote attribute values in selectors, e.g., `input[type="text"]`. They’re only optional in some cases, and it’s a good practice for consistency.
+- Quote attribute values in selectors, e.g., `input[type="text"]` using double quotes. They’re only optional in some cases, and it’s a good practice for consistency.
+- For string values, like in `url()` or `font-family`, use single quotes.
 - Avoid specifying units for zero values, e.g., `margin: 0;` instead of `margin: 0px;`.
 
 ```
@@ -98,15 +99,6 @@ For properties with multiple values, separate each value with a single space fol
   font-family: Helvetica, sans-serif;
 ```
 
-If a single value contains any spaces, that value must be enclosed within single quotation marks.
-
-```
-/* Bad */
-font-family: "Lucida Grande", Helvetica, sans-serif;
-
-/* Good */
-font-family: 'Lucida Grande', Helvetica, sans-serif;
-```
 
 ## Shorthand Notation
 
@@ -125,7 +117,7 @@ Often times we don't need to set all the values a shorthand property represents.
 /* Bad */
 .element {
   background: red;
-  background: url("image.jpg");
+  background: url('image.jpg');
   border-radius: 3px 3px 0 0;
   margin: 0 0 10px;
 }
@@ -133,7 +125,7 @@ Often times we don't need to set all the values a shorthand property represents.
 /* Good */
 .element {
   background-color: red;
-  background-image: url("image.jpg");
+  background-image: url('image.jpg');
   border-top-left-radius: 3px;
   border-top-right-radius: 3px;
   margin-bottom: 10px;
