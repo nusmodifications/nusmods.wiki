@@ -74,7 +74,7 @@ Property-value pairs should be listed starting on the line after the opening cur
 }
 ```
 
-If you prefer in alphabetical order by property. This is to facilitate visual binary scanning of the properties when locating a particular property.
+Sort properties in alphabetical order. This is to facilitate visual binary scanning of the properties when locating a particular property.
 
 ```
 /* Bad */
