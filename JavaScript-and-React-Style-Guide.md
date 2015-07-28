@@ -108,6 +108,18 @@ Following the convention of HTML, we use double quotes `"` for attribute strings
 <p className="content">This is some text.</p>
 ```
 
+**camelCase for Props**
+
+`props` can also be seen as attributes, and the convention set by React is to use camelCase for JSX attributes.
+
+```
+// Bad
+<MyComponent status-text="content"/>
+
+// Good
+<MyComponent statusText="content"/>
+```
+
 **Using JS in JSX**
 
 Statements wrapped in braces are considered JavaScript and hence should adhere to the JS conventions. There should not be spaces before and after the opening and closing braces `{`, `}`.
