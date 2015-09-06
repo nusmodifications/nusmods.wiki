@@ -31,20 +31,6 @@ Please email your resume/CV and preferences to NUSMods Team (nusmods@googlegroup
 
 ### List of Summer Projects
 
-#### NUSFeed
-
-Currently, [Bare Nusessities](https://www.facebook.com/bareNUS) is the only Facebook page [being featured](http://nusmods.com/bareNUS) on NUSMods. There are plans to aggregate the content from a few other NUS-related Facebook pages ([NUSWhispers](https://www.facebook.com/nuswhispers), [Nustyle](https://www.facebook.com/nusdiscount)) into one combined stream, named NUSFeed. This feed will pull content from the various Facebook pages and display them in chronological order. Also, users should be able to filter out content from specific source(s) which they are interested in, and bookmark posts.
-
-The feed system should be easily configurable and extensible to add/modify the list of existing content sources. One potential way of doing this is to create a simple admin dashboard interface.
-
-**Skills Required:**
-- Basic knowledge of HTML/CSS, JavaScript and PHP.
-
-**Difficulty:**
-Medium
-
-***
-
 #### Flexbox Timetable
 
 The current version of NUSMods timetable is built using tables. The downside of using tables is that they are not responsive and not viewable on devices of narrow screen width, such as mobile devices. The team has experimented with approaches such as the new CSS flexbox, and a responsive version of a timetable has been created. In this new version, the timetable layout changes to a vertical one beyond a certain screen width (view example [here](http://nusmods.com/venues/COM1-0113)). However, the downside of the current approach that uses CSS flexbox is that it does not allow modifying of the timetable cells. It should be possible to merge both approaches and create a timetable interface that is both responsive and modifiable.
