@@ -36,6 +36,10 @@ class myComponent extends React.Component {
 class MyComponent extends React.Component {
 ```
 
+**File Naming**
+
+File names for components should be in CamelCase and follows the class name (JS) of the component such as `MyComponent.jsx` and not `my-component.jsx`.
+
 **Methods Ordering**
 
 Methods should generally be ordered by the following:
@@ -106,6 +110,18 @@ Following the convention of HTML, we use double quotes `"` for attribute strings
 
 // Good
 <p className="content">This is some text.</p>
+```
+
+**Enclose user-defined Props in braces**
+
+User-defined props should be passed into the component by wrapping in `{}` even if they are strings. This way, we can easily identify which props are user-defined and which are standard HTML attributes. Also, `count={'1'}` and `count={1}` makes a difference when compiled into JS, the former compiles into `{count: "1"}` while the latter compiles into `{count: 1}`.
+
+```
+// Bad
+<MyComponent statusText="content"/>
+ 
+// Good
+<MyComponent statusText={'content'}/>
 ```
 
 **camelCase for Props**
